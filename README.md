@@ -89,21 +89,7 @@ Fill in the table.
 
 # Part 4 – Choose the Best Cloud Model
 
-Which deployment model would you recommend?
 
-Explain your answer.
-
-Scenario 1
-
-A startup wants the lowest cost and needs to launch quickly.
-
-Scenario 2
-
-A hospital stores highly sensitive patient records.
-
-Scenario 3
-
-A bank wants to keep customer data on-premises but run its website in AWS.
 
 ---
 
