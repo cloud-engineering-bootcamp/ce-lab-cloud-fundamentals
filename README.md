@@ -26,8 +26,8 @@ By completing this lab, you will:
 - AWS account created
 - GitHub account
 - Completed:
-    - Cloud Computing Concepts
-    - AWS Account Setup
+  - Cloud Computing Concepts
+  - AWS Account Setup
 
 ---
 
@@ -48,9 +48,7 @@ Instead of writing code, your task is to think like a cloud consultant and justi
 In your own words answer:
 
 1. What is cloud computing?
-
 2. List three advantages of cloud computing.
-
 3. List two challenges of cloud computing.
 
 ---
@@ -59,13 +57,13 @@ In your own words answer:
 
 Choose the best service model.
 
-| Scenario | IaaS | PaaS | SaaS | Why? |
-|-----------|------|------|------|------|
-| Hosting your own web server | | | | |
-| Gmail | | | | |
-| Developing a web application without managing servers | | | | |
-| Virtual machine for testing | | | | |
-| Microsoft 365 | | | | |
+| Scenario                                              | IaaS | PaaS | SaaS | Why? |
+| ----------------------------------------------------- | ---- | ---- | ---- | ---- |
+| Hosting your own web server                           |      |      |      |      |
+| Gmail                                                 |      |      |      |      |
+| Developing a web application without managing servers |      |      |      |      |
+| Virtual machine for testing                           |      |      |      |      |
+| Microsoft 365                                         |      |      |      |      |
 
 ---
 
@@ -75,15 +73,15 @@ Who is responsible?
 
 Fill in the table.
 
-| Responsibility | AWS | Customer |
-|---------------|-----|----------|
-| Physical servers | | |
-| Operating System patches (EC2) | | |
-| Customer Data | | |
-| IAM Users | | |
-| Data Center Security | | |
-| Security Groups | | |
-| Application Code | | |
+| Responsibility                 | AWS | Customer |
+| ------------------------------ | --- | -------- |
+| Physical servers               |     |          |
+| Operating System patches (EC2) |     |          |
+| Customer Data                  |     |          |
+| IAM Users                      |     |          |
+| Data Center Security           |     |          |
+| Security Groups                |     |          |
+| Application Code               |     |          |
 
 ---
 
@@ -118,24 +116,18 @@ Describe three reasons why moving to AWS could help the business.
 # Part 6 – Reflection
 
 1. Which cloud service model interests you most?
-
 2. Which concept was hardest to understand?
-
 3. What surprised you most about cloud computing?
 
 ---
 
 # Deliverables
 
- - Complete SOLUTION.md.
-
- - Commit your work.
-
- - Push to GitHub.
-
- - Create a Pull Request.
-
- - Submit the PR URL.
+- Complete SOLUTION.md.
+- Commit your work.
+- Push to GitHub.
+- Create a Pull Request.
+- Submit the PR URL.
 
 ---
 
@@ -153,14 +145,14 @@ Describe:
 
 # Grading Rubric
 
-| Criteria | Points |
-|----------|-------:|
-| Cloud concepts | 20 |
-| Service models | 20 |
-| Shared responsibility | 20 |
-| Deployment models | 20 |
-| Reflection | 10 |
-| GitHub submission | 10 |
+| Criteria              | Points |
+| --------------------- | -----: |
+| Cloud concepts        |     20 |
+| Service models        |     20 |
+| Shared responsibility |     20 |
+| Deployment models     |     20 |
+| Reflection            |     10 |
+| GitHub submission     |     10 |
 
 Total: **100**
 
